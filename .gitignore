@@ -1,0 +1,12 @@
+# Dossiers générés par Terragrunt — à régénérer avec `terragrunt stack generate`
+.terragrunt-stack/
+
+# State local persistant (cf. root.hcl) — ne JAMAIS committer (peut contenir des secrets)
+.terragrunt-local-state/
+
+# Artefacts Terraform classiques
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+.DS_Store
